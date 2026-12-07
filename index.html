@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="갤린더는 사진을 찍으면 날짜와 장소별로 달력에 정리해 주는 안드로이드 앱입니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="갤린더">
+<meta property="og:description" content="찍으면 달력에 정리돼요.">
+<title>갤린더 · 찍으면 달력에 정리돼요</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root {
+    --bg: #ffffff;
+    --ink: #17181a;
+    --sub: #5d6168;
+    --line: #e4e5e8;
+    --link: #2563EB;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121314;
+      --ink: #ececee;
+      --sub: #a3a7ae;
+      --line: #2c2e33;
+      --link: #7aa5f8;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    font-size: 17px;
+    line-height: 1.75;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 640px; margin: 0 auto; padding: 72px 20px 64px; }
+  a { color: var(--link); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  .app { margin: 0 0 12px; font-size: 15px; font-weight: 600; color: var(--sub); }
+  h1 { margin: 0; font-size: 34px; line-height: 1.3; font-weight: 700; letter-spacing: -0.02em; }
+  .lead { margin: 20px 0 0; font-size: 18px; }
+  section { margin-top: 56px; padding-top: 44px; border-top: 1px solid var(--line); }
+  h2 { margin: 0 0 18px; font-size: 20px; line-height: 1.45; font-weight: 700; letter-spacing: -0.01em; }
+  p { margin: 0 0 14px; }
+  .sub { color: var(--sub); }
+
+  /* 할 수 있는 것: 굵은 한 줄 + 설명, 상자 없이 */
+  dl { margin: 0; }
+  dt { font-weight: 700; margin-top: 22px; }
+  dt:first-child { margin-top: 0; }
+  dd { margin: 4px 0 0; color: var(--sub); }
+
+  .links { list-style: none; margin: 0; padding: 0; }
+  .links li { margin: 0; }
+  .links a { display: inline-block; padding: 8px 0; }
+
+  footer { max-width: 640px; margin: 0 auto; padding: 32px 20px 56px; border-top: 1px solid var(--line); font-size: 15px; color: var(--sub); }
+  footer p { margin: 0; }
+  @media (min-width: 720px) {
+    main { padding-top: 112px; }
+    h1 { font-size: 40px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="app">갤린더 · 안드로이드 앱</p>
+    <h1>찍으면 달력에<br>정리돼요</h1>
+    <p class="lead">갤린더는 사진을 찍으면 날짜와 장소별로 달력에 정리해 주는 앱이에요. 현장 사진을 날마다 찍는 분도, 아이나 여행 사진을 모으는 분도 나중에 찾기 쉬워요.</p>
+  </header>
+
+  <section aria-labelledby="what">
+    <h2 id="what">할 수 있는 것</h2>
+    <dl>
+      <dt>찍은 날, 찍은 곳으로 저절로 정리</dt>
+      <dd>달력에서 날짜를 누르면 그날 찍은 사진이 나와요. 같은 곳에서 찍은 사진은 장소별로 모여요.</dd>
+      <dt>사진은 내 폰 갤러리에 그대로</dt>
+      <dd>사진과 동영상은 폰 안에만 저장돼요. 다른 곳으로 보내지 않아요.</dd>
+      <dt>홈 화면 달력</dt>
+      <dd>앱을 열지 않아도 홈 화면에서 이번 달 일정을 볼 수 있어요.</dd>
+      <dt>같이 보는 공유 달력</dt>
+      <dd>가족이나 함께 일하는 사람과 일정을 같이 넣고 볼 수 있어요. 한 달력에 5명까지 들어와요.</dd>
+    </dl>
+  </section>
+
+  <section aria-labelledby="privacy">
+    <h2 id="privacy">개인정보는 이렇게 다뤄요</h2>
+    <p>사진, 동영상, 장소, 내 일정, 메모는 폰 안에만 있어요. 서버에는 로그인 정보와 공유 달력의 일정만 저장돼요.</p>
+    <p>카카오나 구글로 로그인할 때는 로그인에 필요한 기본 정보(계정 번호, 이름, 이메일 주소 등)만 받아요. 구글 캘린더, 연락처, 드라이브 같은 다른 정보는 받지 않아요.</p>
+    <p>자세한 내용은 <a href="privacy.html">개인정보 처리방침</a>에 있어요.</p>
+  </section>
+
+  <section aria-labelledby="get">
+    <h2 id="get">받기</h2>
+    <p>구글 플레이스토어에 곧 올라와요.</p>
+  </section>
+
+  <section aria-labelledby="more">
+    <h2 id="more">안내</h2>
+    <ul class="links">
+      <li><a href="terms.html">이용약관</a></li>
+      <li><a href="privacy.html">개인정보 처리방침</a></li>
+      <li><a href="delete-account.html">계정 지우기</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <p>갤린더 · 러닝앤어닝 · contact@edenpick.com</p>
+</footer>
+</body>
+</html>

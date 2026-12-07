@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="갤린더 공유 달력 초대 코드를 확인하고 앱에서 바로 들어가세요.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="갤린더 공유 달력 초대">
+<meta property="og:description" content="초대 코드를 확인하고 앱에서 바로 들어가세요.">
+<title>공유 달력 초대 · 갤린더</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root {
+    --bg: #ffffff;
+    --ink: #17181a;
+    --sub: #5d6168;
+    --line: #e4e5e8;
+    --blue: #2563EB;
+    --link: #2563EB;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121314;
+      --ink: #ececee;
+      --sub: #a3a7ae;
+      --line: #2c2e33;
+      --link: #7aa5f8;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 480px; margin: 0 auto; padding: 64px 20px 56px; }
+  a { color: var(--link); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  [hidden] { display: none !important; }
+
+  .app { margin: 0 0 10px; font-size: 15px; font-weight: 600; color: var(--sub); }
+  h1 { margin: 0; font-size: 26px; line-height: 1.4; font-weight: 700; letter-spacing: -0.02em; }
+  .lead { margin: 12px 0 0; color: var(--sub); }
+
+  .code-label { margin: 48px 0 4px; font-size: 15px; font-weight: 600; color: var(--sub); }
+  .code {
+    margin: 0;
+    font-size: 52px;
+    line-height: 1.2;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    font-variant-numeric: tabular-nums;
+    -webkit-user-select: all;
+    user-select: all;
+  }
+  .code span + span { margin-left: 0.3em; }
+
+  .copy-row { display: flex; align-items: center; gap: 16px; margin-top: 4px; min-height: 44px; }
+  .copy {
+    -webkit-appearance: none;
+    appearance: none;
+    background: none;
+    border: 0;
+    margin: 0;
+    padding: 10px 0;
+    min-height: 44px;
+    font: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--link);
+    cursor: pointer;
+  }
+  .copy:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .status { margin: 0; font-size: 15px; color: var(--sub); }
+
+  .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 56px;
+    margin-top: 36px;
+    padding: 0 24px;
+    border-radius: 999px;
+    background: var(--blue);
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .btn:active { opacity: 0.85; }
+  .btn:focus-visible, .copy:focus-visible, a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+
+  .hint { margin: 16px 0 0; font-size: 16px; color: var(--ink); }
+  .note { margin: 16px 0 0; font-size: 15px; color: var(--sub); }
+
+  section { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--line); }
+  h2 { margin: 0 0 20px; font-size: 19px; line-height: 1.45; font-weight: 700; }
+  .steps { list-style: none; counter-reset: step; padding: 0; margin: 0 0 24px; }
+  .steps li { counter-increment: step; position: relative; padding-left: 36px; margin: 0 0 18px; }
+  .steps li::before {
+    content: counter(step);
+    position: absolute; left: 0; top: 0;
+    font-weight: 700; color: var(--sub);
+    font-variant-numeric: tabular-nums;
+  }
+  .path { font-weight: 700; }
+  .small { margin: 0; font-size: 15px; color: var(--sub); }
+
+  footer { max-width: 480px; margin: 0 auto; padding: 24px 20px 48px; border-top: 1px solid var(--line); font-size: 15px; }
+  footer a { display: inline-block; margin-right: 20px; padding: 6px 0; color: var(--sub); }
+
+  @media (min-width: 720px) {
+    main { padding-top: 96px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <p class="app">갤린더 · 공유 달력</p>
+
+  <noscript>
+    <h1>공유 달력에 초대받았어요</h1>
+    <p class="lead">브라우저 설정 때문에 초대 코드를 보여 드리지 못했어요. 주소 맨 끝 ‘c=’ 뒤의 숫자 8자리가 초대 코드예요. 아래 순서대로 앱에서 넣어 주세요.</p>
+  </noscript>
+
+  <div id="ok" hidden>
+    <h1>공유 달력에 초대받았어요</h1>
+    <p class="lead">아래 코드로 함께 쓰는 달력에 들어갈 수 있어요.</p>
+
+    <p class="code-label">초대 코드</p>
+    <p class="code" id="code"><span id="c1"></span><span id="c2"></span></p>
+    <div class="copy-row">
+      <button class="copy" id="copy" type="button">코드 복사</button>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </div>
+
+    <a class="btn" id="open" href="fieldalbum://join">앱에서 열기</a>
+    <p class="hint" id="hint" hidden>앱이 열리지 않았나요? 아직 설치되지 않았을 수 있어요. 아래 순서대로 해 주세요.</p>
+    <p class="note">코드는 만든 날부터 7일 동안 쓸 수 있어요. 지났다면 초대한 분께 새 코드를 부탁해 주세요.</p>
+  </div>
+
+  <div id="bad" hidden>
+    <h1>초대 코드를 찾지 못했어요</h1>
+    <p class="lead">링크가 잘렸거나 잘못 복사된 것 같아요. 초대한 분께 링크를 다시 보내 달라고 하거나, 숫자 8자리 코드를 받아 앱에서 직접 넣어 주세요.</p>
+  </div>
+
+  <section aria-labelledby="install">
+    <h2 id="install">앱이 없다면</h2>
+    <ol class="steps">
+      <li><strong>갤린더를 설치해요.</strong><br><span class="sub">플레이스토어에 곧 올라와요. 그 전에는 초대한 분께 설치 방법을 물어봐 주세요.</span></li>
+      <li>앱을 열고 <span class="path">설정 › 공유 달력 › 초대 코드로 들어가기</span>를 눌러요.</li>
+      <li id="step3">위의 초대 코드 8자리를 넣어요.</li>
+    </ol>
+    <p class="small">처음 한 번은 카카오나 구글로 로그인해요. 만 14세 이상만 쓸 수 있어요.</p>
+  </section>
+</main>
+
+<footer>
+  <a href="privacy.html">개인정보 처리방침</a>
+  <a href="terms.html">이용약관</a>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  // 주소의 ?c= 에서 코드 읽기 (띄어쓰기·하이픈은 빼고 숫자 8자리만 받음)
+  var raw = '';
+  try {
+    var m = /[?&]c=([^&#]*)/.exec(window.location.search);
+    if (m) raw = decodeURIComponent(m[1].replace(/\+/g, ' '));
+  } catch (e) {
+    raw = '';
+  }
+  var code = raw.replace(/[\s-]/g, '');
+  var valid = /^[0-9]{8}$/.test(code);
+
+  var okBox = document.getElementById('ok');
+  var badBox = document.getElementById('bad');
+  var step3 = document.getElementById('step3');
+
+  if (!valid) {
+    badBox.hidden = false;
+    step3.textContent = '초대받은 코드 8자리를 넣어요.';
+    return;
+  }
+
+  okBox.hidden = false;
+  var codeEl = document.getElementById('code');
+  document.getElementById('c1').textContent = code.slice(0, 4);
+  document.getElementById('c2').textContent = code.slice(4);
+
+  // 앱에서 열기
+  var open = document.getElementById('open');
+  var hint = document.getElementById('hint');
+  open.href = 'fieldalbum://join?c=' + code;
+
+  // 누른 뒤에도 이 화면에 그대로 있으면 (앱이 없을 때) 안내를 보여 줌
+  var leftAt = 0;
+  function gone() { leftAt = Date.now(); }
+  document.addEventListener('visibilitychange', function () { if (document.hidden) gone(); });
+  window.addEventListener('pagehide', gone);
+  window.addEventListener('blur', gone);
+  open.addEventListener('click', function () {
+    var tappedAt = Date.now();
+    window.setTimeout(function () {
+      if (leftAt < tappedAt && !document.hidden) hint.hidden = false;
+    }, 1800);
+  });
+
+  // 코드 복사
+  var copyBtn = document.getElementById('copy');
+  var statusEl = document.getElementById('status');
+  var clearTimer = 0;
+
+  function say(text) {
+    statusEl.textContent = text;
+    window.clearTimeout(clearTimer);
+    clearTimer = window.setTimeout(function () { statusEl.textContent = ''; }, 3000);
+  }
+
+  function oldCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    ta.setSelectionRange(0, text.length);
+    var done = false;
+    try { done = document.execCommand('copy'); } catch (e) { done = false; }
+    document.body.removeChild(ta);
+    return done;
+  }
+
+  function selectCode() {
+    try {
+      var range = document.createRange();
+      range.selectNodeContents(codeEl);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+    } catch (e) { /* 고를 수 없으면 그냥 둠 */ }
+  }
+
+  function result(done) {
+    if (done) {
+      say('복사했어요');
+    } else {
+      selectCode();
+      say('복사가 안 됐어요. 코드를 길게 눌러 복사해 주세요.');
+    }
+  }
+
+  copyBtn.addEventListener('click', function () {
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(code).then(
+        function () { result(true); },
+        function () { result(oldCopy(code)); }
+      );
+    } else {
+      result(oldCopy(code));
+    }
+  });
+})();
+</script>
+</body>
+</html>
