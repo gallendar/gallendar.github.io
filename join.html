@@ -6,15 +6,15 @@
 <meta name="color-scheme" content="light dark">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="갤린더 공유 달력 초대 코드를 확인하고 앱에서 바로 들어가세요.">
+<meta name="description" content="갤린더 초대 코드를 확인하고 앱에서 바로 들어가세요.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="갤린더 공유 달력 초대">
+<meta property="og:title" content="갤린더 초대">
 <meta property="og:description" content="초대 코드를 확인하고 앱에서 바로 들어가세요.">
 <meta property="og:image" content="https://gallendar.github.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<title>공유 달력 초대 · 갤린더</title>
+<title>초대 · 갤린더</title>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
@@ -132,7 +132,7 @@
 </head>
 <body>
 <main>
-  <p class="app">갤린더 · 공유 달력</p>
+  <p class="app" id="app">갤린더 · 공유 달력</p>
 
   <noscript>
     <h1>공유 달력에 초대받았어요</h1>
@@ -140,8 +140,8 @@
   </noscript>
 
   <div id="ok" hidden>
-    <h1>공유 달력에 초대받았어요</h1>
-    <p class="lead">아래 코드로 함께 쓰는 달력에 들어갈 수 있어요.</p>
+    <h1 id="okTitle">공유 달력에 초대받았어요</h1>
+    <p class="lead" id="okLead">아래 코드로 함께 쓰는 달력에 들어갈 수 있어요.</p>
 
     <p class="code-label">초대 코드</p>
     <p class="code" id="code"><span id="c1"></span><span id="c2"></span></p>
@@ -164,7 +164,7 @@
     <h2 id="install">앱이 없다면</h2>
     <ol class="steps">
       <li><strong>갤린더를 설치해요.</strong><br><span class="sub">플레이스토어에 곧 올라와요. 그 전에는 초대한 분께 설치 방법을 물어봐 주세요.</span></li>
-      <li>앱을 열고 <span class="path">설정 › 공유 달력 › 초대 코드로 들어가기</span>를 눌러요.</li>
+      <li>앱을 열고 <span class="path" id="path">설정 › 공유 달력 › 초대 코드로 들어가기</span>를 눌러요.</li>
       <li id="step3">위의 초대 코드 8자리를 넣어요.</li>
     </ol>
     <p class="small">처음 한 번은 카카오나 구글로 로그인해요. 만 14세 이상만 쓸 수 있어요.</p>
@@ -190,6 +190,16 @@
   }
   var code = raw.replace(/[\s-]/g, '');
   var valid = /^[0-9]{8}$/.test(code);
+
+  // 사람 초대 (일정 보내기, 12/18): 앱이 주소 끝에 k=p 를 붙여 보냄 → 글만 바꿈 (코드 · 단추는 같음)
+  var person = /[?&]k=p(&|#|$)/.test(window.location.search);
+  if (person) {
+    document.title = '일정 보내기 초대 · 갤린더';
+    document.getElementById('app').textContent = '갤린더 · 일정 보내기';
+    document.getElementById('okTitle').textContent = '일정을 주고받을 사람으로 초대받았어요';
+    document.getElementById('okLead').textContent = '아래 코드를 넣으면 초대한 분과 서로 일정을 보낼 수 있어요. 달력을 같이 쓰는 것은 아니에요.';
+    document.getElementById('path').textContent = '설정 › 일정 보내기 › 받은 초대 코드 넣기';
+  }
 
   var okBox = document.getElementById('ok');
   var badBox = document.getElementById('bad');
